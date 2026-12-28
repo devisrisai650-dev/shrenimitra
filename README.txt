@@ -32,18 +32,3 @@ STATIONS
 5   The temple with four gates     https://shrenimitra.deed.page/?s=5
 6   Where the river meets the sea  https://shrenimitra.deed.page/?s=6
 
-SCOPE
-This is an independent prototype. Local organizers and language reviewers
-should check stories and synthetic narration before a field trial.
-Activity shows the last 1,500 interactions in one browser, including repeat
-visits. Export CSV saves that browser's events. Station link opens include
-typed and shared URLs. The laptop cannot count everyone in the room.
-Progress can disappear if the visitor clears browser storage.
-
-SOURCE
-The website folder contains the published static files and licenses.
-To serve a separate copy, upload the contents of website to an HTTPS
-static host. Keep index.html and sw.js in the same folder. Check the
-story links and print fresh signs from that host's QR stations page.
-The printed posters and the offline file in this kit use the original
-deed.page URL. Keep private hosting credentials separate from public files.
