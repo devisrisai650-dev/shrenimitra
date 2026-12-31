@@ -1,0 +1,5 @@
+300 synthetic visits, 50 concurrent clients, 2 processes, 1200 HTTP requests, 900 distinct events, 900 retries deduplicated. Elapsed ms 1214 p95 ms 319
+Reporting unavailable, will retry
+PASS: outage fallback, authorization, range requests, input validation, reporting across replicas
+
+This local run used Node 24 and a temporary PostgreSQL instance. Each visit requested the HTML and 4 KiB of audio, then sent and retried a batch of three events. The reporting-unavailable line came from an intentional database failure. No external traffic generator, CDN, mobile rendering or full-track streaming was included. Docker Compose, physical devices and production hosting remain untested.
